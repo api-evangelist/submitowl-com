@@ -1,0 +1,28 @@
+aid: submitowl-com
+name: SubmitOwl
+description: 'SubmitOwl is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/submitowl-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-27'
+modified: '2026-12-27'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://submitowl.com
+- type: Documentation
+  url: https://submitowl.com/docs/guides/ai-integrations/
+x-submission-notes: API https://api.submitowl.com/v1 with ak_ workspace key; MCP https://api.submitowl.com/mcp
+  OAuth 2.1; docs /docs/.
+x-submission-probe: Docs 200 naming https://api.submitowl.com/v1 and /mcp; no OpenAPI or llms.txt
